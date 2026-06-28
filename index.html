@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>نمونه کارهای من</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: Tahoma, Arial, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        header {
+            text-align: center;
+            color: white;
+            padding: 40px 20px;
+        }
+        
+        header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+        
+        header p {
+            font-size: 1.2em;
+            opacity: 0.9;
+        }
+        
+        .portfolio {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            padding: 20px;
+        }
+        
+        .project-card {
+            background: white;            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            transition: transform 0.3s;
+        }
+        
+        .project-card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .project-image {
+            width: 100%;
+            height: 200px;
+            background: #ddd;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #666;
+        }
+        
+        .project-info {
+            padding: 20px;
+        }
+        
+        .project-info h3 {
+            color: #333;
+            margin-bottom: 10px;
+        }
+        
+        .project-info p {
+            color: #666;
+            line-height: 1.6;
+        }
+        
+        footer {
+            text-align: center;
+            color: white;
+            padding: 30px;
+            margin-top: 40px;
+        }
+        
+        .contact {
+            margin-top: 20px;
+        }
+        
+        .contact a {
+            color: white;
+            text-decoration: none;
+            margin: 0 10px;
+            font-size: 1.1em;        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>👋 سلام، من [نام شما] هستم</h1>
+            <p>توسعه‌دهنده وب | طراح | برنامه‌نویس</p>
+        </header>
+        
+        <div class="portfolio">
+            <!-- پروژه ۱ -->
+            <div class="project-card">
+                <div class="project-image">تصویر پروژه ۱</div>
+                <div class="project-info">
+                    <h3>نام پروژه اول</h3>
+                    <p>توضیحات کوتاه درباره این پروژه و تکنولوژی‌های استفاده شده</p>
+                </div>
+            </div>
+            
+            <!-- پروژه ۲ -->
+            <div class="project-card">
+                <div class="project-image">تصویر پروژه ۲</div>
+                <div class="project-info">
+                    <h3>نام پروژه دوم</h3>
+                    <p>توضیحات کوتاه درباره این پروژه و تکنولوژی‌های استفاده شده</p>
+                </div>
+            </div>
+            
+            <!-- پروژه ۳ -->
+            <div class="project-card">
+                <div class="project-image">تصویر پروژه ۳</div>
+                <div class="project-info">
+                    <h3>نام پروژه سوم</h3>
+                    <p>توضیحات کوتاه درباره این پروژه و تکنولوژی‌های استفاده شده</p>
+                </div>
+            </div>
+        </div>
+        
+        <footer>
+            <h2>تماس با من</h2>
+            <div class="contact">
+                <a href="mailto:your@email.com">📧 ایمیل</a>
+                <a href="#">💼 لینکدین</a>
+                <a href="#">🐙 گیت‌هاب</a>
+            </div>
+            <p style="margin-top: 20px;">© 2026 - تمامی حقوق محفوظ است</p>
+        </footer>
+    </div>
+</body></html>
